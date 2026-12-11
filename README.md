@@ -165,15 +165,6 @@ My master's thesis project focused on designing and implementing an automated se
 | University of Information Technology and Management | Postgraduate Studies – IT Project Management | 2026–2027 |
 | University of Warmia and Mazury | B.Eng. Computer Science – IT Systems Engineering | 2021–2025 |
 
-### Research Interests
-
-- Cloud Computing & Distributed Systems
-- Cloud Native Architectures
-- Platform Engineering & Infrastructure Automation
-- Artificial Intelligence
-- Cybersecurity & Automated Incident Response
-- Technology Entrepreneurship
-
 ---
 
 ## 📈 Current Focus
