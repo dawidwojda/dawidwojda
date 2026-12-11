@@ -76,8 +76,6 @@ Beyond engineering, I am developing my expertise in technology entrepreneurship,
 - AWS Golden Jacket — In progress
 - CNCF Golden Kubestronaut — In progress
 
-[View all my certifications on CertDirectory](https://certdirectory.io/profile/dawid-wojda)
-
 ---
 
 ## 🛠️ Technology Stack
