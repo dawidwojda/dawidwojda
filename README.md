@@ -2,7 +2,7 @@
 <h1 align="center">Hi, I'm Dawid Wojda 👋</h1>
 
 <h3 align="center">
-DevOps & Platform Engineer | Corefork Founder | Cloud Native & AWS
+DevOps & Platform Engineer | AWS | Kubernetes | Cloud Native
 </h3>
 
 <p align="center">
@@ -28,7 +28,6 @@ My expertise spans AWS, Kubernetes, Infrastructure as Code, Internal Developer P
 Beyond engineering, I am developing my expertise in technology entrepreneurship, business strategy, project management and technical leadership.
 
 - 💼 Mid DevOps Engineer at Kuchnia Vikinga
-- 🚀 Founder of Corefork
 - 🎓 M.Sc. Computer Science student at PJATK
 - 📚 Postgraduate student in IT Project Management
 - ☁️ AWS and Cloud Native certified professional
@@ -174,23 +173,6 @@ My master's thesis project focused on designing and implementing an automated se
 - Artificial Intelligence
 - Cybersecurity & Automated Incident Response
 - Technology Entrepreneurship
-
----
-
-## 🏢 Corefork
-
-I founded Corefork with the long-term vision of building technology-driven solutions at the intersection of cloud infrastructure, automation, artificial intelligence and entrepreneurship.
-
-### Areas of Interest
-
-- Cloud Native SaaS
-- Infrastructure & Platform Engineering
-- Artificial Intelligence & Automation
-- Technology Consulting
-- Digital Product Development
-- Business Strategy & Innovation
-
-My ambition is to combine engineering excellence with business leadership and build technology that delivers measurable, long-term value.
 
 ---
 
