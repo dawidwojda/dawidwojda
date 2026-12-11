@@ -185,7 +185,7 @@ I am interested in connecting with engineers, technology leaders, researchers, f
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://certdirectory.io/profile/dawid-wojda">
-    <img src="https://img.shields.io/badge/CertDirectory-Certifications-2563EB?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/Certifications-2563EB?style=for-the-badge" alt="Certifications" />
   </a>
 </p>
 
